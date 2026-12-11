@@ -1,5 +1,3 @@
-<img src="icon.png" width="96" alt="">
-
 # Decko Gekko
 
 Ставить ігри для Windows і ROM-и на Steam Deck через домашню мережу, додає їх у Steam і прибирає.
