@@ -2,7 +2,7 @@
 
 English · [Українською](README.uk.md)
 
-> **Beta.** It's used every day on a real Deck, but parts of it haven't been tried on many setups yet. If something goes wrong, please [open an issue](../../issues).
+> **Beta.** It's used every day on a real Deck, but parts of it haven't been tried on many setups yet. If something goes wrong, use **Help → Write to the developer**, or [open an issue](../../issues).
 
 **Put Windows games and ROMs on your Steam Deck from your PC. Drag them onto the window, and they show up in Steam, with Proton and artwork.**
 
@@ -58,6 +58,7 @@ The app checks this repository, downloads new versions in the background and ins
 
 - Windows 10 or 11 on the PC, SteamOS on the Deck.
 - What leaves your PC: the files you drop go to your Deck. To look up a game's rating and artwork, its name goes to ProtonDB, Steam and SteamGridDB. Updates come from this repository on GitHub. There are no analytics.
+- **Help → Write to the developer** sends a message, and if you leave the box ticked, the versions and the app's recent activity log. You can read all of it before it goes. IP addresses and your PC and user names are taken out. It goes by email through Web3Forms.
 - BIOS files and games aren't included or downloaded. Use your own.
 - The interface is in English and Ukrainian (**Language** menu).
 
