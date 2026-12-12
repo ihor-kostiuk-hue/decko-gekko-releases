@@ -1,5 +1,9 @@
 # Decko Gekko
 
+English · [Українською](README.uk.md)
+
+> **Beta.** It's used every day on a real Deck, but parts of it haven't been tried on many setups yet. If something goes wrong, please [open an issue](../../issues).
+
 **Put Windows games and ROMs on your Steam Deck from your PC. Drag them onto the window, and they show up in Steam, with Proton and artwork.**
 
 No USB sticks, no Desktop Mode, no "Add a Non-Steam Game". The PC and the Deck only need to be on the same home network.
@@ -58,9 +62,3 @@ The app checks this repository, downloads new versions in the background and ins
 - The interface is in English and Ukrainian (**Language** menu).
 
 This repository holds releases only; the code lives separately.
-
----
-
-### Українською
-
-Decko Gekko ставить Windows-ігри та ROM-и на Steam Deck з ПК: перетягуєш у вікно, і вони з'являються в Steam з Proton і обкладинками. Завантажити можна в [останньому релізі](../../releases/latest). Мову програми можна змінити в меню «Мова».
