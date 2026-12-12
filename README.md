@@ -1,15 +1,66 @@
 # Decko Gekko
 
-Ставить ігри для Windows і ROM-и на Steam Deck через домашню мережу, додає їх у Steam і прибирає.
+**Put Windows games and ROMs on your Steam Deck from your PC. Drag them onto the window, and they show up in Steam, with Proton and artwork.**
 
-## Встановити
+No USB sticks, no Desktop Mode, no "Add a Non-Steam Game". The PC and the Deck only need to be on the same home network.
 
-Завантаж `Decko-Gekko-Setup-….exe` з останнього [релізу](../../releases/latest) і запусти. Програма ставиться для твого користувача, без прав адміністратора.
+![The games on the Deck, with their artwork](screenshots/games.png)
 
-Windows може показати «Windows захистив ваш ПК», бо інсталятор не підписаний: «Докладніше» → «Однаково запустити».
+## What it does
 
-## Оновлення
+- **Games.** Drop a game folder, an installer or an archive. Decko Gekko copies the game to the Deck, picks the `.exe` to run, adds it to Steam, turns on Proton and fetches artwork from SteamGridDB. Installers (Inno Setup, NSIS) are run quietly on the PC first and cleaned up after.
+- **ROMs.** Drop ROMs or archives of them. Each file goes to its system's folder in EmuDeck, and Steam ROM Manager adds them to Steam with no window. One Steam restart covers everything in the queue.
+- **What's already there.** It lists every game and ROM on the Deck, however it got there: the size, which drive it's on, and whether it has artwork. Change a game's name, exe, launch options or Proton version, or remove it along with its Steam shortcut, artwork and shader cache.
+- **How it'll run.** The ProtonDB rating and Steam Deck Verified status are shown before you copy.
+- **Artwork.** Every SteamGridDB picture for the game, sorted by kind: cover, wide, background, logo and icon. The first picture of each kind is picked for you. Games with no artwork can all get it in one click.
+- **BIOS.** It tells you which consoles are missing a BIOS and which file each one needs. Drop the BIOS, or an archive with it, and it's checked by its hash and saved under the name the emulator looks for.
+- **Free up space.** It finds the Proton prefixes and shader caches left behind by removed games. Ones that hold saves stay unticked.
+- **A queue.** Keep dropping things while a copy is running.
+- **An SSH switch on the Deck.** An optional "SSH" entry in the Steam library turns SSH on and off from Game Mode. It switches off by itself after two hours.
 
-Програма сама перевіряє цей репозиторій, тихо завантажує нову версію і ставить її, коли закриваєш програму. Унизу вікна з'явиться «Версія … готова · Перезапустити», якщо хочеш оновитися одразу. Перевірити вручну: «Довідка» → «Перевірити оновлення».
+<table>
+  <tr>
+    <td><img src="screenshots/new-game.png" alt="Adding a game: its name in Steam, the exe, free space and how it runs on the Deck"></td>
+    <td><img src="screenshots/copying.png" alt="Copying a game, with more waiting in the queue"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/roms.png" alt="ROMs grouped by system, with a note about a missing BIOS"></td>
+    <td><img src="screenshots/artwork.png" alt="Picking artwork from SteamGridDB"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/free-up-space.png" alt="Free up space: what removed games left behind"></td>
+    <td></td>
+  </tr>
+</table>
 
-Тут лише релізи; код живе окремо.
+## Install
+
+1. Download `Decko-Gekko-Setup-….exe` from the [latest release](../../releases/latest) and run it. It installs for your user only and doesn't need admin rights.
+   The installer isn't signed, so Windows may say "Windows protected your PC". Click **More info**, then **Run anyway**.
+2. Turn on SSH on the Deck once. Go to Desktop Mode, open Konsole (Steam + X brings up the keyboard) and type:
+   ```sh
+   passwd                              # only if the Deck has no password yet
+   sudo systemctl enable --now sshd
+   ```
+3. Open Decko Gekko. It finds the Deck on your network and asks for the Deck's password once. From then on it signs in with a key: **the password is never saved**.
+
+For artwork, add a free [SteamGridDB API key](https://www.steamgriddb.com/profile/preferences/api) in the settings. ROMs need [EmuDeck](https://www.emudeck.com/) on the Deck.
+
+## Updates
+
+The app checks this repository, downloads new versions in the background and installs them when you close it. To update right away, click **Restart** when the bar at the bottom says a new version is ready. To check yourself, go to **Help → Check for updates**.
+
+## Good to know
+
+- Windows 10 or 11 on the PC, SteamOS on the Deck.
+- What leaves your PC: the files you drop go to your Deck. To look up a game's rating and artwork, its name goes to ProtonDB, Steam and SteamGridDB. Updates come from this repository on GitHub. There are no analytics.
+- BIOS files and games aren't included or downloaded. Use your own.
+- The interface is in English and Ukrainian (**Language** menu).
+
+This repository holds releases only; the code lives separately.
+
+---
+
+### Українською
+
+Decko Gekko ставить Windows-ігри та ROM-и на Steam Deck з ПК: перетягуєш у вікно, і вони з'являються в Steam з Proton і обкладинками. Завантажити можна в [останньому релізі](../../releases/latest). Мову програми можна змінити в меню «Мова».
