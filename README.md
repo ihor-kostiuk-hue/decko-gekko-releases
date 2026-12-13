@@ -13,7 +13,7 @@ No USB sticks, no Desktop Mode, no "Add a Non-Steam Game". The PC and the Deck o
 ## What it does
 
 - **Games.** Drop a game folder, an installer or an archive. Decko Gekko copies the game to the Deck, picks the `.exe` to run, adds it to Steam, turns on Proton and fetches artwork from SteamGridDB. Installers (Inno Setup, NSIS) are run quietly on the PC first and cleaned up after.
-- **ROMs.** Drop ROMs or archives of them. Each file goes to its system's folder in EmuDeck or RetroDECK. With EmuDeck, Steam ROM Manager adds them to Steam with no window. Have both? You see both, get a word before copying a game twice, and can move ROMs from one to the other in seconds. One Steam restart covers everything in the queue.
+- **ROMs.** Drop ROMs or archives of them. Each file goes to its system's folder in EmuDeck or RetroDECK. With EmuDeck, Steam ROM Manager adds them to Steam with no window. RetroDECK gets covers, and with one tick its own Steam Sync puts the games into Steam. Have both? You see both, get a word before copying a game twice, and can move ROMs from one to the other in seconds. One Steam restart covers everything in the queue.
 - **What's already there.** It lists every game and ROM on the Deck, however it got there: the size, which drive it's on, and whether it has artwork. Change a game's name, exe, launch options or Proton version, or remove it along with its Steam shortcut, artwork and shader cache.
 - **How it'll run.** The ProtonDB rating and Steam Deck Verified status are shown before you copy.
 - **Artwork.** Every SteamGridDB picture for the game, sorted by kind: cover, wide, background, logo and icon. The first picture of each kind is picked for you. Games with no artwork can all get it in one click.
